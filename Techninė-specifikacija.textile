@@ -1,0 +1,15 @@
+Sistemos apibrėžimas:
+	Ventiliavimo sistemos valdymo programėlė yra skirta palengvinti vartotojų kasdienį gyvenimą karštuoju metu laikotarpiu. Programėlės veikimo principas gana paprastas: išmaniuoju įrenginiu bus galima nustatyti norimą temperatūra, kurią pasiekus sistema įsijungtų, taip pat numatyta galimybė įjungti sistemą nepriklausomai nuo aplinkos temperatūros.
+
+***
+
+	Naudojama technika:
+	Sistemai reikalingas mobilusis įrenginys, atitinkantis tokius techninės įrangos reikalavimus:
+	 *  „Android“ operacinė sistema.
+	 *  5,72MB laisvos vietos mobiliajame įrenginyje.
+	Taip pat reikalinga papildoma technika:
+	  * Arduino UNO R3 priedėlis.
+	  * Temperatūros sensorius.
+	  * Bluetooth daviklis.
+	  * Persiuntimo modulis
+	 *  Ventiliatorius.
