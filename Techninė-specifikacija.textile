@@ -10,6 +10,5 @@ Sistemos apibrėžimas:
 	Taip pat reikalinga papildoma technika:
 	  * Arduino UNO R3 priedėlis.
 	  * Temperatūros sensorius.
-	  * Bluetooth daviklis.
-	  * Persiuntimo modulis
+	  * Bluetooth modulis.
 	 *  Ventiliatorius.
