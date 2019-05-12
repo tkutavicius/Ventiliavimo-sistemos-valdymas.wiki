@@ -12,3 +12,8 @@ Sistemos apibrėžimas:
 	  * Temperatūros sensorius.
 	  * Bluetooth modulis.
 	 *  Ventiliatorius.
+
+***
+
+Techninės įrangos sukomplektavimas
+!https://www.part.lt/img/aa92db80d2e77f99c937d485db6ca3c8245.PNG!
