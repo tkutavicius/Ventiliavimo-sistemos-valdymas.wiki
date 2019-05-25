@@ -1,1 +1,1 @@
-![](https://www.part.lt/img/1f76f18f4f012a6432e38271f69c9ff3684.PNG)
+![](https://www.part.lt/img/ccebd01f9b36ffc64b9b98721de833aa982.png)
