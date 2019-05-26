@@ -1,0 +1,1 @@
+![](https://www.part.lt/img/eb4f096bdc039b65edb67e31508e83bb213.PNG)
